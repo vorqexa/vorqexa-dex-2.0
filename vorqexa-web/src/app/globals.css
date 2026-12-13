@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-base: #030504;
-  --color-panel: #0b0f0d;
-  --color-panel-2: #0f1512;
-  --color-line: #1c2620;
-  --color-mint: #b6fad0;
-  --color-on-mint: #04140d;
-  --color-fg: #edf5f0;
-  --color-muted: #7c9089;
-  --color-prose: #a7b5b1;
+  --color-base: #0a0a0a;
+  --color-panel: #111111;
+  --color-panel-2: #151515;
+  --color-line: #242424;
+  --color-mint: #a5f6cd;
+  --color-on-mint: #0a0a0a;
+  --color-fg: #f4f6f5;
+  --color-muted: #7a837f;
+  --color-prose: #9aa39f;
   --color-ask: #e28a7f;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
@@ -74,7 +74,7 @@ h1, h2, h3 { text-wrap: balance; }
 p { text-wrap: pretty; }
 
 ::selection {
-  background: rgba(182, 250, 208, 0.25);
+  background: rgba(165, 246, 205, 0.25);
   color: #fff;
 }
 
@@ -91,8 +91,8 @@ body::before {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(600px 400px at 85% -5%, rgba(182, 250, 208, 0.1), transparent 60%),
-    radial-gradient(500px 400px at -5% 40%, rgba(182, 250, 208, 0.05), transparent 60%);
+    radial-gradient(600px 400px at 85% -5%, rgba(165, 246, 205, 0.1), transparent 60%),
+    radial-gradient(500px 400px at -5% 40%, rgba(165, 246, 205, 0.05), transparent 60%);
 }
 
 /* ---------- Motion (only when the user has not asked for less) ---------- */
