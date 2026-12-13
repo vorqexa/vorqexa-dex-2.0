@@ -83,18 +83,6 @@ p { text-wrap: pretty; }
   outline-offset: 3px;
 }
 
-/* Subtle mint glow backdrop */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(600px 400px at 85% -5%, rgba(165, 246, 205, 0.1), transparent 60%),
-    radial-gradient(500px 400px at -5% 40%, rgba(165, 246, 205, 0.05), transparent 60%);
-}
-
 /* ---------- Motion (only when the user has not asked for less) ---------- */
 @keyframes fade-up {
   from { opacity: 0; transform: translateY(14px); }
