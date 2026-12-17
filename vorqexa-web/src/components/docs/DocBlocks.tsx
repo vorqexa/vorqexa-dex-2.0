@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { DocBlock } from "@/content/docs";
 
-const h3 = "mb-2 mt-7 font-display text-[1.1875rem] font-semibold text-fg";
-const p = "mb-4 text-lead text-prose";
+const h3 = "mb-2 mt-8 font-display text-card font-semibold text-fg";
+const p = "mb-4 max-w-[680px] text-lead text-prose";
 
 function EntryTitle({ title, href }: { title: string; href?: string }) {
   if (!href) return <>{title}</>;
@@ -32,7 +32,7 @@ function Block({ block }: { block: DocBlock }) {
 
     case "list":
       return (
-        <ul className="mb-4 list-disc space-y-1.5 pl-5 text-lead text-prose marker:text-mint">
+        <ul className="mb-4 max-w-[680px] list-disc space-y-1.5 pl-5 text-lead text-prose marker:text-mint">
           {block.items.map((item) => (
             <li key={item}>{item}</li>
           ))}
@@ -45,11 +45,11 @@ function Block({ block }: { block: DocBlock }) {
           {block.items.map((step, i) => (
             <li
               key={step.title}
-              className="relative rounded-panel border border-line bg-panel py-4 pl-12 pr-4 phone:py-[19px] phone:pl-[58px] phone:pr-5"
+              className="relative rounded-panel border border-line bg-panel py-4 pl-12 pr-4 phone:py-[18px] phone:pl-[54px] phone:pr-5"
             >
               <span
                 aria-hidden="true"
-                className="absolute left-3.5 top-4 grid size-[25px] place-items-center rounded-full bg-mint text-[13px] font-extrabold text-on-mint phone:left-[18px] phone:top-[18px]"
+                className="absolute left-3.5 top-4 grid size-[24px] place-items-center rounded-full bg-mint text-xs font-bold text-on-mint phone:left-[18px] phone:top-[17px]"
               >
                 {i + 1}
               </span>
@@ -64,7 +64,7 @@ function Block({ block }: { block: DocBlock }) {
 
     case "callout":
       return (
-        <p className="my-6 border-l-[3px] border-mint py-1 pl-4 text-lead text-prose">
+        <p className="my-6 max-w-[680px] border-l-[3px] border-mint py-1 pl-4 text-lead text-prose">
           <strong className="font-semibold text-fg">{block.label}</strong>{" "}
           {block.text}
         </p>

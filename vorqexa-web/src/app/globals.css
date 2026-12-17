@@ -22,19 +22,19 @@
   --breakpoint-tablet: 901px;
   --breakpoint-desktop: 1101px;
 
-  /* Fluid type scale */
-  --text-display: clamp(1.9rem, 1.2rem + 3vw, 3.25rem);
-  --text-display--line-height: 1.06;
-  --text-display--letter-spacing: -0.025em;
-  --text-title: clamp(1.625rem, 1.3rem + 1.1vw, 2rem);
-  --text-title--line-height: 1.2;
+  /* Fluid type scale (calm: smaller sizes, roomier line height) */
+  --text-display: clamp(1.6rem, 1.2rem + 1.8vw, 2.5rem);
+  --text-display--line-height: 1.12;
+  --text-display--letter-spacing: -0.02em;
+  --text-title: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --text-title--line-height: 1.25;
   --text-title--letter-spacing: -0.015em;
-  --text-card: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
-  --text-card--line-height: 1.35;
-  --text-lead: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
-  --text-lead--line-height: 1.65;
-  --text-copy: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
-  --text-copy--line-height: 1.65;
+  --text-card: clamp(0.9375rem, 0.92rem + 0.12vw, 1rem);
+  --text-card--line-height: 1.4;
+  --text-lead: clamp(0.9rem, 0.88rem + 0.15vw, 0.9375rem);
+  --text-lead--line-height: 1.7;
+  --text-copy: clamp(0.84rem, 0.83rem + 0.08vw, 0.875rem);
+  --text-copy--line-height: 1.7;
 
   /* Corner radii (circular fallback values; larger squircle values further down) */
   --radius-control: 8px;

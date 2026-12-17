@@ -123,7 +123,7 @@ export const docsSections: readonly DocSection[] = [
       { type: "h3", text: "Orders" },
       {
         type: "p",
-        text: "The order types available on Vorqexa depend on the current trading configuration. They may include market, limit, Immediate-or-Cancel (IOC), Fill-or-Kill (FOK), Post-Only, and Reduce-Only orders.",
+        text: "The order types available on Vorqexa depend on the current trading configuration. They may include market, limit, immediate-or-cancel (IOC), fill-or-kill (FOK), post-only, and reduce-only orders.",
       },
       {
         type: "p",
@@ -157,7 +157,7 @@ export const docsSections: readonly DocSection[] = [
         items: [
           "The asset",
           "The supported network",
-          "The destination",
+          "The destination address",
           "Any applicable transaction or network fees",
         ],
       },
@@ -252,7 +252,7 @@ export const docsSections: readonly DocSection[] = [
       },
       {
         type: "p",
-        text: "Vorqexa works with a third party for parts of its trading infrastructure, through a strategic partnership with our partners.",
+        text: "Vorqexa works with a third-party partner on parts of its trading infrastructure through a strategic partnership.",
       },
       {
         type: "p",
@@ -291,11 +291,11 @@ export const docsSections: readonly DocSection[] = [
           },
           {
             title: "Does Vorqexa use third-party infrastructure?",
-            text: "Yes. We work with a third party for parts of our trading infrastructure, through a strategic partnership with our partners. This lets us focus on the product, the interface, and the overall trading experience.",
+            text: "Yes. We work with a third-party partner on parts of our trading infrastructure through a strategic partnership. This lets us focus on the product, the interface, and the overall trading experience.",
           },
           {
             title: "Is Vorqexa the same as its infrastructure partner?",
-            text: "No. Vorqexa is the product and user-facing trading platform. Parts of the underlying trading infrastructure are provided by a third party through our partnerships.",
+            text: "No. Vorqexa is the product and user-facing trading platform. Parts of the underlying trading infrastructure are provided by a third party through a strategic partnership.",
           },
           {
             title: "Does Vorqexa hold my private keys?",
@@ -341,7 +341,7 @@ export const docsSections: readonly DocSection[] = [
           },
           {
             title: "PnL",
-            text: "Profit and Loss, representing the financial result of a trading position.",
+            text: "Profit and loss, the financial result of a trading position.",
           },
           {
             title: "Slippage",
@@ -400,7 +400,7 @@ export const docsSections: readonly DocSection[] = [
           },
           {
             title: "Infrastructure",
-            text: "Vorqexa works with a third party for parts of its trading infrastructure, through a strategic partnership with our partners.",
+            text: "Vorqexa works with a third-party partner on parts of its trading infrastructure through a strategic partnership.",
           },
         ],
       },

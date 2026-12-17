@@ -21,6 +21,8 @@ export function ChainLogo({
         width={size}
         height={size}
         unoptimized
+        loading="eager"
+        decoding="async"
         className="flex-none rounded-full object-contain"
         style={{ width: size, height: size }}
       />
