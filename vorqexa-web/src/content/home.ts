@@ -56,14 +56,14 @@ export const steps = {
 };
 
 export const infrastructure = {
-  heading: "The infrastructure behind Vorqexa",
+  heading: "The Infrastructure Behind Vorqexa",
   paragraphs: [
     "Vorqexa is the product you use to discover markets, place trades, and manage positions.",
-    "We work with a third party for parts of our trading infrastructure, through a strategic partnership with our partners. This lets us focus on the product, the interface, and the overall trading experience.",
+    "We work with a third-party partner on parts of our trading infrastructure through a strategic partnership. This lets us focus on the product, the interface, and the overall trading experience.",
   ],
   columns: [
     { title: "Vorqexa", caption: "Product • Interface • Experience • Brand" },
-    { title: "Infrastructure", caption: "Provided through our partners" },
+    { title: "Infrastructure", caption: "Provided through a strategic partnership" },
   ],
 };
 
