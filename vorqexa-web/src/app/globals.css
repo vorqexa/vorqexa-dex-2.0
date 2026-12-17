@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-base: #0a0a0a;
+  --color-base: #000000;
   --color-panel: #111111;
   --color-panel-2: #151515;
   --color-line: #242424;
