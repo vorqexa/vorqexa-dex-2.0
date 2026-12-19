@@ -4,7 +4,7 @@ export const siteConfig = {
   // Single source of truth for every "Launch app" / Buy / Sell link.
   dexUrl: "https://dex.vorqexa.xyz/",
   socials: {
-    x: null as string | null, // not configured yet
+    x: "https://x.com/Vorqexa" as string | null,
     telegram: "https://t.me/VORQEXACOMMUNITY",
     github: "https://github.com/vorqexa",
     youtube: "https://www.youtube.com/@vorqexa-DEX",
