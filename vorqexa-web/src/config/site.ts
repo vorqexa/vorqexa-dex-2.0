@@ -10,7 +10,6 @@ export const siteConfig = {
     youtube: "https://www.youtube.com/@vorqexa-DEX",
   },
   nav: [
-    { label: "Features", href: "/#features" },
     { label: "How it works", href: "/#how-it-works" },
     { label: "Fees", href: "/#fees" },
     { label: "Docs", href: "/docs" },

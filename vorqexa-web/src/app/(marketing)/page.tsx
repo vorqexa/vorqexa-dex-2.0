@@ -1,6 +1,5 @@
 import { Container } from "@/components/ui/Container";
 import { Hero } from "@/components/marketing/Hero";
-import { Features } from "@/components/marketing/Features";
 import { Steps } from "@/components/marketing/Steps";
 import { Fees } from "@/components/marketing/Fees";
 import { Chains } from "@/components/marketing/Chains";
@@ -13,7 +12,6 @@ export default function Home() {
       <Container>
         <div className="border-t border-line" />
       </Container>
-      <Features />
       <Steps />
       <Fees />
       <Chains />

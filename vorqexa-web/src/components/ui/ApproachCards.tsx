@@ -6,7 +6,7 @@ export type CardItem = { title: string; text: string };
 
 /**
  * One idea per screen on phones (icon, title, copy, divider), 2 columns on
- * tablets and 4 on desktop. Same pattern for Features and Steps.
+ * tablets and 4 on desktop. Used for the Steps section.
  */
 export function ApproachCards({
   items,
