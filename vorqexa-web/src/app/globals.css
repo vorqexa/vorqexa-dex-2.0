@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source "../";
 
 @theme inline {
   --color-base: #000000;
@@ -7,13 +8,13 @@
   --color-line: #242424;
   --color-mint: #a5f6cd;
   --color-on-mint: #0a0a0a;
-  --color-fg: #f4f6f5;
-  --color-muted: #7a837f;
-  --color-prose: #9aa39f;
+  --color-fg: #ffffff;
+  --color-muted: #ffffff;
+  --color-prose: #ffffff;
   --color-ask: #e28a7f;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
@@ -23,18 +24,33 @@
   --breakpoint-desktop: 1101px;
 
   /* Fluid type scale (calm: smaller sizes, roomier line height) */
-  --text-display: clamp(1.6rem, 1.2rem + 1.8vw, 2.5rem);
+  --text-display: clamp(2rem, 1.5rem + 2.6vw, 3.5rem);
   --text-display--line-height: 1.12;
   --text-display--letter-spacing: -0.02em;
-  --text-title: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --text-title: clamp(1.5rem, 1.25rem + 1vw, 2.125rem);
   --text-title--line-height: 1.25;
   --text-title--letter-spacing: -0.015em;
-  --text-card: clamp(0.9375rem, 0.92rem + 0.12vw, 1rem);
+  --text-card: clamp(1.0625rem, 1rem + 0.2vw, 1.1875rem);
   --text-card--line-height: 1.4;
-  --text-lead: clamp(0.9rem, 0.88rem + 0.15vw, 0.9375rem);
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
   --text-lead--line-height: 1.7;
-  --text-copy: clamp(0.84rem, 0.83rem + 0.08vw, 0.875rem);
+  --text-copy: clamp(0.9375rem, 0.9rem + 0.15vw, 1.0625rem);
   --text-copy--line-height: 1.7;
+
+  /* Page type scale: one calm set of sizes, used everywhere */
+  --text-hero: clamp(2.125rem, 1.45rem + 3.2vw, 3.75rem);
+  --text-hero--line-height: 1.08;
+  --text-hero--letter-spacing: -0.03em;
+  --text-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+  --text-h2--line-height: 1.15;
+  --text-h2--letter-spacing: -0.025em;
+  --text-sub: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-sub--line-height: 1.65;
+  --text-tile-title: clamp(1.125rem, 1.08rem + 0.25vw, 1.25rem);
+  --text-tile-title--line-height: 1.3;
+  --text-tile-title--letter-spacing: -0.01em;
+  --text-small: clamp(0.9375rem, 0.92rem + 0.1vw, 1rem);
+  --text-small--line-height: 1.65;
 
   /* Corner radii (circular fallback values; larger squircle values further down) */
   --radius-control: 8px;
@@ -43,8 +59,8 @@
 
   /* Fluid spacing */
   --spacing-gutter: clamp(1rem, 0.5rem + 2vw, 2rem);
-  --spacing-section: clamp(3.75rem, 2.4rem + 5.5vw, 6rem);
-  --spacing-head: clamp(1.75rem, 1.1rem + 2.6vw, 3.25rem);
+  --spacing-section: clamp(4.5rem, 3rem + 6vw, 7.5rem);
+  --spacing-head: clamp(2rem, 1.2rem + 3vw, 4rem);
 }
 
 :root {
@@ -81,6 +97,42 @@ p { text-wrap: pretty; }
 :focus-visible {
   outline: 2px solid var(--color-mint);
   outline-offset: 3px;
+}
+
+/* ---------- Glow backgrounds (mint) ---------- */
+.hero-glow {
+  position: relative;
+  isolation: isolate;
+}
+.hero-glow::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -8rem 0 0 0;
+  pointer-events: none;
+  background:
+    radial-gradient(38% 30% at 0% 45%, rgba(165, 246, 205, 0.09), transparent 72%),
+    radial-gradient(42% 30% at 100% 32%, rgba(165, 246, 205, 0.12), transparent 72%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 25%, #000 70%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 25%, #000 70%, transparent 100%);
+}
+
+/* One line style for the whole site: section breaks, footer, inner dividers */
+.divider {
+  height: 1px;
+  width: 100%;
+  margin-inline: auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(165, 246, 205, 0.2) 14%,
+    rgba(165, 246, 205, 0.2) 86%,
+    transparent
+  );
+}
+.text-body-light {
+  font-weight: 400;
+  letter-spacing: 0.005em;
 }
 
 /* ---------- Motion (only when the user has not asked for less) ---------- */
@@ -190,3 +242,39 @@ p { text-wrap: pretty; }
     corner-shape: round;
   }
 }
+/* Bold secondary text */
+.text-muted,
+.text-prose,
+.text-copy,
+.text-lead {
+  font-weight: 600;
+}
+
+
+/* noglow:start */
+html,
+body {
+  background: #000 !important;
+}
+.bg-mint,
+.bg-mint:hover,
+.bg-mint:focus-visible {
+  box-shadow: none !important;
+}
+[class*="radial-gradient"] {
+  background-image: none !important;
+}
+/* noglow:end */
+
+
+/* hero-noglow:start */
+.hero-glow {
+  background: none !important;
+}
+.hero-glow::before,
+.hero-glow::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+/* hero-noglow:end */

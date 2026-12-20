@@ -79,9 +79,6 @@ export function OrderBookPreview() {
         <div className="flex min-w-0 flex-wrap items-center gap-2 text-[14.5px] font-semibold">
           <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-mint" />
           ETH / USDC
-          <span className="ml-1.5 text-[10px] font-semibold uppercase tracking-[0.08em] opacity-55">
-            Market preview · Example data
-          </span>
         </div>
         <div className="font-mono text-[14.5px] text-mint">{midLabel}</div>
       </div>
@@ -109,10 +106,6 @@ export function OrderBookPreview() {
           <BookRow key={row.price} row={row} side="bid" />
         ))}
       </div>
-
-      <p className="border-y border-white/5 px-3.5 py-2 text-[11px] leading-[1.4] text-fg/55">
-        Example order-book data — live prices appear in the Vorqexa trading app.
-      </p>
 
       <div className="flex gap-2.5 px-3.5 py-3 phone:px-[18px] phone:py-3.5">
         <ButtonLink href={siteConfig.dexUrl} variant="ghost" size="block" aria-label="Sell">

@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Vorqexa",
-  tagline: "Perpetual trading, built with transparency.",
+  tagline: "Perpetual trading, built simply.",
   // Single source of truth for every "Launch app" / Buy / Sell link.
   dexUrl: "https://dex.vorqexa.xyz/",
   socials: {
@@ -12,7 +12,7 @@ export const siteConfig = {
   nav: [
     { label: "Features", href: "/#features" },
     { label: "How it works", href: "/#how-it-works" },
-    { label: "Infrastructure", href: "/#infrastructure" },
+    { label: "Fees", href: "/#fees" },
     { label: "Docs", href: "/docs" },
   ],
 } as const;

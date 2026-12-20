@@ -1,32 +1,30 @@
 import { siteConfig } from "@/config/site";
 import { cta } from "@/content/home";
-import { Section } from "@/components/ui/Section";
+import { Container } from "@/components/ui/Container";
 import { ButtonLink } from "@/components/ui/ButtonLink";
+import { ChevronRight } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Reveal";
+import { SectionDivider } from "@/components/ui/Divider";
 
 export function CtaBand() {
   return (
-    <Section>
-      <Reveal>
-        <div className="rounded-panel border border-line bg-panel px-5 py-11 text-center phone:px-7 phone:py-14 tablet:px-10 tablet:py-[70px]">
-          <h2 className="mx-auto max-w-[480px] font-display text-title font-semibold">
-            {cta.heading}
-          </h2>
-          <p className="mt-3.5 text-lead text-muted">{cta.text}</p>
-          <div className="mt-7 flex flex-col gap-2.5 phone:flex-row phone:justify-center phone:gap-3.5">
-            <ButtonLink
-              href={siteConfig.dexUrl}
-              aria-label="Launch app"
-              className="w-full phone:w-auto"
-            >
-              Launch app
-            </ButtonLink>
-            <ButtonLink href="/docs" variant="ghost" className="w-full phone:w-auto">
-              Read the docs
+    <section className="relative z-[1]">
+      <SectionDivider />
+      <div className="py-section">
+      <Container>
+        <Reveal className="text-center">
+          <h2 className="mx-auto max-w-[16ch] font-display text-h2 font-bold">{cta.heading}</h2>
+          <p className="text-body-light mx-auto mt-5 max-w-[36ch] text-sub text-prose phone:max-w-[46ch]">
+            {cta.text}
+          </p>
+          <div className="mt-9 flex justify-center">
+            <ButtonLink href={siteConfig.dexUrl} variant="glow" size="lg" aria-label="Launch app">
+              Launch app <ChevronRight />
             </ButtonLink>
           </div>
-        </div>
-      </Reveal>
-    </Section>
+        </Reveal>
+      </Container>
+      </div>
+    </section>
   );
 }

@@ -1,0 +1,253 @@
+diff --git a/vorqexa-web/src/app/(marketing)/docs/page.tsx b/vorqexa-web/src/app/(marketing)/docs/page.tsx
+index db3fa40..5a42b97 100644
+--- a/vorqexa-web/src/app/(marketing)/docs/page.tsx
++++ b/vorqexa-web/src/app/(marketing)/docs/page.tsx
+@@ -10,7 +10,7 @@ export const metadata: Metadata = {
+ export default function DocsPage() {
+   return (
+     <article className="[overflow-wrap:anywhere]">
+-      <p className="text-xs font-medium uppercase tracking-[0.14em] text-mint">
++      <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-mint">
+         {docsIntro.eyebrow}
+       </p>
+       <h1 className="mb-4 mt-3 font-display text-display font-semibold">
+diff --git a/vorqexa-web/src/app/globals.css b/vorqexa-web/src/app/globals.css
+index 87eb37b..c4403ff 100644
+--- a/vorqexa-web/src/app/globals.css
++++ b/vorqexa-web/src/app/globals.css
+@@ -31,9 +31,9 @@
+   --text-title--letter-spacing: -0.015em;
+   --text-card: clamp(0.9375rem, 0.92rem + 0.12vw, 1rem);
+   --text-card--line-height: 1.4;
+-  --text-lead: clamp(0.9rem, 0.88rem + 0.15vw, 0.9375rem);
++  --text-lead: clamp(0.775rem, 0.755rem + 0.15vw, 0.8125rem);
+   --text-lead--line-height: 1.7;
+-  --text-copy: clamp(0.84rem, 0.83rem + 0.08vw, 0.875rem);
++  --text-copy: clamp(0.715rem, 0.705rem + 0.08vw, 0.75rem);
+   --text-copy--line-height: 1.7;
+ 
+   /* Corner radii (circular fallback values; larger squircle values further down) */
+diff --git a/vorqexa-web/src/components/docs/DocBlocks.tsx b/vorqexa-web/src/components/docs/DocBlocks.tsx
+index c49916f..51714b7 100644
+--- a/vorqexa-web/src/components/docs/DocBlocks.tsx
++++ b/vorqexa-web/src/components/docs/DocBlocks.tsx
+@@ -49,7 +49,7 @@ function Block({ block }: { block: DocBlock }) {
+             >
+               <span
+                 aria-hidden="true"
+-                className="absolute left-3.5 top-4 grid size-[24px] place-items-center rounded-full bg-mint text-xs font-bold text-on-mint phone:left-[18px] phone:top-[17px]"
++                className="absolute left-3.5 top-4 grid size-[24px] place-items-center rounded-full bg-mint text-[10px] font-bold text-on-mint phone:left-[18px] phone:top-[17px]"
+               >
+                 {i + 1}
+               </span>
+diff --git a/vorqexa-web/src/components/docs/DocsNav.tsx b/vorqexa-web/src/components/docs/DocsNav.tsx
+index f4bddb0..0fea9ba 100644
+--- a/vorqexa-web/src/components/docs/DocsNav.tsx
++++ b/vorqexa-web/src/components/docs/DocsNav.tsx
+@@ -51,7 +51,7 @@ export function DocsNav({ items }: { items: readonly Item[] }) {
+       aria-label="Documentation"
+       className="rounded-panel border border-line bg-panel p-4 tablet:border-0 tablet:bg-transparent tablet:p-0"
+     >
+-      <p className="mb-3 text-xs font-medium uppercase tracking-[0.12em] text-muted">
++      <p className="mb-3 text-[10px] font-medium uppercase tracking-[0.12em] text-muted">
+         Documentation
+       </p>
+       <ul className="grid max-h-60 gap-0.5 overflow-auto phone:max-h-none phone:grid-cols-2 tablet:grid-cols-1">
+@@ -62,7 +62,7 @@ export function DocsNav({ items }: { items: readonly Item[] }) {
+               <a
+                 href={`#${id}`}
+                 aria-current={isActive ? "location" : undefined}
+-                className={`block rounded-lg px-2.5 py-[7px] text-sm transition-colors duration-150 ${
++                className={`block rounded-lg px-2.5 py-[7px] text-xs transition-colors duration-150 ${
+                   isActive
+                     ? "bg-panel-2 text-mint"
+                     : "text-muted hover:bg-panel hover:text-fg"
+diff --git a/vorqexa-web/src/components/layout/Footer.tsx b/vorqexa-web/src/components/layout/Footer.tsx
+index 225c208..04c3e4c 100644
+--- a/vorqexa-web/src/components/layout/Footer.tsx
++++ b/vorqexa-web/src/components/layout/Footer.tsx
+@@ -11,7 +11,7 @@ import {
+ } from "./SocialIcons";
+ 
+ const linkClass =
+-  "group inline-flex min-h-7 items-center gap-[9px] text-[13px] text-muted transition-colors duration-150 hover:text-mint phone:text-[13.5px]";
++  "group inline-flex min-h-7 items-center gap-[9px] text-[11px] text-muted transition-colors duration-150 hover:text-mint phone:text-[11.5px]";
+ 
+ export function Footer() {
+   const { socials } = siteConfig;
+@@ -55,7 +55,7 @@ export function Footer() {
+           </div>
+         </div>
+ 
+-        <p className="mt-5 text-[11.5px] leading-[1.55] text-muted phone:mt-[18px] phone:text-[12.5px]">
++        <p className="mt-5 text-[10px] leading-[1.55] text-muted phone:mt-[18px] phone:text-[10.5px]">
+           Vorqexa
+           <br />
+           {siteConfig.tagline}
+diff --git a/vorqexa-web/src/components/layout/Header.tsx b/vorqexa-web/src/components/layout/Header.tsx
+index ee5e0eb..2ac85e8 100644
+--- a/vorqexa-web/src/components/layout/Header.tsx
++++ b/vorqexa-web/src/components/layout/Header.tsx
+@@ -22,7 +22,7 @@ export function Header() {
+               <Link
+                 key={item.href}
+                 href={item.href}
+-                className="text-[14.5px] text-muted transition-colors duration-150 hover:text-fg"
++                className="text-[12.5px] text-muted transition-colors duration-150 hover:text-fg"
+               >
+                 {item.label}
+               </Link>
+diff --git a/vorqexa-web/src/components/layout/MobileMenu.tsx b/vorqexa-web/src/components/layout/MobileMenu.tsx
+index 3ca3111..aec82a1 100644
+--- a/vorqexa-web/src/components/layout/MobileMenu.tsx
++++ b/vorqexa-web/src/components/layout/MobileMenu.tsx
+@@ -59,7 +59,7 @@ export function MobileMenu() {
+               key={item.href}
+               href={item.href}
+               onClick={() => setOpen(false)}
+-              className="flex min-h-11 items-center rounded-control px-3 text-fg transition-colors hover:bg-white/5"
++              className="flex min-h-11 items-center rounded-control px-3 text-sm text-fg transition-colors hover:bg-white/5"
+             >
+               {item.label}
+             </Link>
+diff --git a/vorqexa-web/src/components/marketing/Chains.tsx b/vorqexa-web/src/components/marketing/Chains.tsx
+index 791b224..1ed0b2c 100644
+--- a/vorqexa-web/src/components/marketing/Chains.tsx
++++ b/vorqexa-web/src/components/marketing/Chains.tsx
+@@ -8,13 +8,13 @@ function Row({ hidden = false }: { hidden?: boolean }) {
+       {chains.list.map((c) => (
+         <li
+           key={c.slug}
+-          className="flex flex-none items-center gap-3.5 whitespace-nowrap text-base font-medium text-muted"
++          className="flex flex-none items-center gap-3.5 whitespace-nowrap text-sm font-medium text-muted"
+         >
+           <ChainLogo slug={c.slug} short={c.short} size={32} />
+           <span>{c.name}</span>
+         </li>
+       ))}
+-      <li className="flex-none whitespace-nowrap text-base font-medium text-mint">
++      <li className="flex-none whitespace-nowrap text-sm font-medium text-mint">
+         + {chains.moreCount} more
+       </li>
+     </ul>
+diff --git a/vorqexa-web/src/components/marketing/Features.tsx b/vorqexa-web/src/components/marketing/Features.tsx
+index e65a315..45d281d 100644
+--- a/vorqexa-web/src/components/marketing/Features.tsx
++++ b/vorqexa-web/src/components/marketing/Features.tsx
+@@ -14,7 +14,7 @@ export function Features() {
+               key={item.title}
+               className="bg-panel px-[22px] py-[26px] transition-colors duration-300 hover:bg-panel-2 phone:px-7 phone:py-8"
+             >
+-              <div className="font-mono text-xs text-muted">
++              <div className="font-mono text-[10px] text-muted">
+                 {String(i + 1).padStart(2, "0")}
+               </div>
+               <h3 className="mt-3.5 font-display text-card font-semibold">{item.title}</h3>
+diff --git a/vorqexa-web/src/components/marketing/Hero.tsx b/vorqexa-web/src/components/marketing/Hero.tsx
+index 28cba50..42e032c 100644
+--- a/vorqexa-web/src/components/marketing/Hero.tsx
++++ b/vorqexa-web/src/components/marketing/Hero.tsx
+@@ -54,7 +54,7 @@ export function Hero() {
+             {hero.stats.map((s) => (
+               <div key={s.title} className="min-w-0">
+                 <h4 className="text-lg font-semibold phone:text-[22px]">{s.title}</h4>
+-                <span className="mt-1 block text-xs leading-[1.4] text-muted phone:text-[13px]">
++                <span className="mt-1 block text-[10px] leading-[1.4] text-muted phone:text-[11px]">
+                   {s.caption}
+                 </span>
+               </div>
+diff --git a/vorqexa-web/src/components/marketing/Infrastructure.tsx b/vorqexa-web/src/components/marketing/Infrastructure.tsx
+index c155a2e..bb504ba 100644
+--- a/vorqexa-web/src/components/marketing/Infrastructure.tsx
++++ b/vorqexa-web/src/components/marketing/Infrastructure.tsx
+@@ -22,7 +22,7 @@ export function Infrastructure() {
+             {infrastructure.columns.map((c) => (
+               <div key={c.title}>
+                 <h4 className="text-[17px] font-semibold text-mint phone:text-xl">{c.title}</h4>
+-                <span className="mt-[3px] block text-[10.5px] leading-[1.35] text-muted phone:text-xs">
++                <span className="mt-[3px] block text-[10px] leading-[1.35] text-muted phone:text-[10px]">
+                   {c.caption}
+                 </span>
+               </div>
+diff --git a/vorqexa-web/src/components/marketing/OrderBookPreview.tsx b/vorqexa-web/src/components/marketing/OrderBookPreview.tsx
+index 3b90afe..f276454 100644
+--- a/vorqexa-web/src/components/marketing/OrderBookPreview.tsx
++++ b/vorqexa-web/src/components/marketing/OrderBookPreview.tsx
+@@ -52,7 +52,7 @@ function BookRow({ row, side }: { row: Row; side: "ask" | "bid" }) {
+   const pct = Math.min(100, (row.total / maxTotal) * 100);
+   const isAsk = side === "ask";
+   return (
+-    <div className="relative flex justify-between px-3.5 py-[5px] font-mono text-[10px] min-[381px]:text-[11px] phone:px-[18px] phone:text-[13px]">
++    <div className="relative flex justify-between px-3.5 py-[5px] font-mono text-[10px] phone:px-[18px] phone:text-[11px]">
+       <span
+         aria-hidden="true"
+         className={`bar-grow absolute inset-y-0 z-0 ${isAsk ? "right-0 origin-right bg-ask/8" : "left-0 origin-left bg-mint/8"}`}
+@@ -76,17 +76,17 @@ export function OrderBookPreview() {
+       className="anim-fade-up mx-auto w-full max-w-[720px] min-w-0 overflow-hidden rounded-card border border-line bg-panel tablet:mx-0 tablet:max-w-none"
+     >
+       <div className="flex items-center justify-between gap-3 border-b border-line p-3.5 phone:px-[18px] phone:py-4">
+-        <div className="flex min-w-0 flex-wrap items-center gap-2 text-[14.5px] font-semibold">
++        <div className="flex min-w-0 flex-wrap items-center gap-2 text-[12.5px] font-semibold">
+           <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-mint" />
+           ETH / USDC
+           <span className="ml-1.5 text-[10px] font-semibold uppercase tracking-[0.08em] opacity-55">
+             Market preview · Example data
+           </span>
+         </div>
+-        <div className="font-mono text-[14.5px] text-mint">{midLabel}</div>
++        <div className="font-mono text-[12.5px] text-mint">{midLabel}</div>
+       </div>
+ 
+-      <div className="flex justify-between px-3.5 pb-1 pt-[9px] font-mono text-[10px] text-muted phone:px-[18px] phone:pt-2.5 phone:text-[11.5px]">
++      <div className="flex justify-between px-3.5 pb-1 pt-[9px] font-mono text-[10px] text-muted phone:px-[18px] phone:pt-2.5">
+         <span>Price</span>
+         <span>Size</span>
+         <span>Total</span>
+@@ -99,7 +99,7 @@ export function OrderBookPreview() {
+         ))}
+       </div>
+ 
+-      <div className="flex items-center justify-between border-y border-line bg-panel-2 px-3.5 py-[9px] text-[11px] text-muted phone:px-[18px] phone:text-xs">
++      <div className="flex items-center justify-between border-y border-line bg-panel-2 px-3.5 py-[9px] text-[10px] text-muted phone:px-[18px]">
+         <span>Spread</span>
+         <b className="font-mono font-medium text-fg">{spreadLabel}</b>
+       </div>
+@@ -110,7 +110,7 @@ export function OrderBookPreview() {
+         ))}
+       </div>
+ 
+-      <p className="border-y border-white/5 px-3.5 py-2 text-[11px] leading-[1.4] text-fg/55">
++      <p className="border-y border-white/5 px-3.5 py-2 text-[10px] leading-[1.4] text-fg/55">
+         Example order-book data — live prices appear in the Vorqexa trading app.
+       </p>
+ 
+diff --git a/vorqexa-web/src/components/marketing/Steps.tsx b/vorqexa-web/src/components/marketing/Steps.tsx
+index 0a7b604..b042230 100644
+--- a/vorqexa-web/src/components/marketing/Steps.tsx
++++ b/vorqexa-web/src/components/marketing/Steps.tsx
+@@ -15,7 +15,7 @@ export function Steps() {
+               style={{ "--i": i } as React.CSSProperties}
+               className="reveal-item border-l border-line pl-4 transition-colors duration-300 hover:border-mint phone:pl-5"
+             >
+-              <div className="font-mono text-[13px] text-mint">
++              <div className="font-mono text-[11px] text-mint">
+                 {String(i + 1).padStart(2, "0")}
+               </div>
+               <h3 className="mt-2.5 font-display text-card font-semibold">{item.title}</h3>
+diff --git a/vorqexa-web/src/components/ui/ButtonLink.tsx b/vorqexa-web/src/components/ui/ButtonLink.tsx
+index fa9fd2f..5dc3ae7 100644
+--- a/vorqexa-web/src/components/ui/ButtonLink.tsx
++++ b/vorqexa-web/src/components/ui/ButtonLink.tsx
+@@ -26,9 +26,9 @@ const variants = {
+ };
+ 
+ const sizes = {
+-  md: "min-h-11 px-[26px] text-[14.5px]",
+-  nav: "min-h-10 px-[18px] text-[13.5px] tablet:min-h-11 tablet:px-[26px] tablet:text-[14.5px]",
+-  block: "min-h-11 flex-1 px-2.5 text-[12.5px] phone:text-[13.5px]",
++  md: "min-h-11 px-[26px] text-[12.5px]",
++  nav: "min-h-10 px-[18px] text-[11.5px] tablet:min-h-11 tablet:px-[26px] tablet:text-[12.5px]",
++  block: "min-h-11 flex-1 px-2.5 text-[11px] phone:text-[11.5px]",
+ };
+ 
+ export function ButtonLink({
