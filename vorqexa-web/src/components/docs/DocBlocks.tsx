@@ -49,7 +49,7 @@ function Block({ block }: { block: DocBlock }) {
             >
               <span
                 aria-hidden="true"
-                className="absolute left-3.5 top-4 grid size-[24px] place-items-center rounded-full bg-mint text-xs font-bold text-on-mint phone:left-[18px] phone:top-[17px]"
+                className="absolute left-3.5 top-4 grid size-[24px] place-items-center rounded-full bg-mint text-[10px] font-bold text-on-mint phone:left-[18px] phone:top-[17px]"
               >
                 {i + 1}
               </span>

@@ -22,7 +22,7 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-[15px] text-muted transition-colors duration-150 hover:text-fg"
+                className="text-[13px] text-muted transition-colors duration-150 hover:text-fg"
               >
                 {item.label}
               </Link>

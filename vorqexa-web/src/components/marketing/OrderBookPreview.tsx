@@ -52,7 +52,7 @@ function BookRow({ row, side }: { row: Row; side: "ask" | "bid" }) {
   const pct = Math.min(100, (row.total / maxTotal) * 100);
   const isAsk = side === "ask";
   return (
-    <div className="relative flex justify-between px-3.5 py-[5px] font-mono text-[10px] min-[381px]:text-[11px] phone:px-[18px] phone:text-[13px]">
+    <div className="relative flex justify-between px-3.5 py-[5px] font-mono text-[10px] phone:px-[18px] phone:text-[11px]">
       <span
         aria-hidden="true"
         className={`bar-grow absolute inset-y-0 z-0 ${isAsk ? "right-0 origin-right bg-ask/8" : "left-0 origin-left bg-mint/8"}`}
@@ -76,14 +76,14 @@ export function OrderBookPreview() {
       className="anim-fade-up mx-auto w-full max-w-[720px] min-w-0 overflow-hidden rounded-card border border-line bg-panel tablet:mx-0 tablet:max-w-none"
     >
       <div className="flex items-center justify-between gap-3 border-b border-line p-3.5 phone:px-[18px] phone:py-4">
-        <div className="flex min-w-0 flex-wrap items-center gap-2 text-[14.5px] font-semibold">
+        <div className="flex min-w-0 flex-wrap items-center gap-2 text-[12.5px] font-semibold">
           <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-mint" />
           ETH / USDC
         </div>
-        <div className="font-mono text-[14.5px] text-mint">{midLabel}</div>
+        <div className="font-mono text-[12.5px] text-mint">{midLabel}</div>
       </div>
 
-      <div className="flex justify-between px-3.5 pb-1 pt-[9px] font-mono text-[10px] text-muted phone:px-[18px] phone:pt-2.5 phone:text-[11.5px]">
+      <div className="flex justify-between px-3.5 pb-1 pt-[9px] font-mono text-[10px] text-muted phone:px-[18px] phone:pt-2.5">
         <span>Price</span>
         <span>Size</span>
         <span>Total</span>
@@ -96,7 +96,7 @@ export function OrderBookPreview() {
         ))}
       </div>
 
-      <div className="flex items-center justify-between border-y border-line bg-panel-2 px-3.5 py-[9px] text-[11px] text-muted phone:px-[18px] phone:text-xs">
+      <div className="flex items-center justify-between border-y border-line bg-panel-2 px-3.5 py-[9px] text-[10px] text-muted phone:px-[18px]">
         <span>Spread</span>
         <b className="font-mono font-medium text-fg">{spreadLabel}</b>
       </div>

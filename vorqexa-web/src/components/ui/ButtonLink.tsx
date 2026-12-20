@@ -33,10 +33,10 @@ const variants = {
 };
 
 const sizes = {
-  lg: "min-h-[3.25rem] px-8 text-[1rem]",
-  md: "min-h-11 px-[26px] text-[14.5px]",
-  nav: "min-h-10 px-[18px] text-[13.5px] tablet:min-h-11 tablet:px-[26px] tablet:text-[14.5px]",
-  block: "min-h-11 flex-1 px-2.5 text-[12.5px] phone:text-[13.5px]",
+  lg: "min-h-[3.25rem] px-8 text-[0.875rem]",
+  md: "min-h-11 px-[26px] text-[12.5px]",
+  nav: "min-h-10 px-[18px] text-[11.5px] tablet:min-h-11 tablet:px-[26px] tablet:text-[12.5px]",
+  block: "min-h-11 flex-1 px-2.5 text-[11px] phone:text-[11.5px]",
 };
 
 export function ButtonLink({

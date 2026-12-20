@@ -58,7 +58,7 @@ export function Hero() {
             {hero.stats.map((s) => (
               <li key={s.title} className="px-5 py-5 phone:px-6">
                 <p className="text-[1rem] font-semibold leading-snug text-fg">{s.title}</p>
-                <span className="mt-1 block text-sm leading-[1.5] text-muted">{s.caption}</span>
+                <span className="mt-1 block text-xs leading-[1.5] text-muted">{s.caption}</span>
               </li>
             ))}
           </ul>

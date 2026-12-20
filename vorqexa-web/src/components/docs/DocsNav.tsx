@@ -51,7 +51,7 @@ export function DocsNav({ items }: { items: readonly Item[] }) {
       aria-label="Documentation"
       className="rounded-panel border border-line bg-panel p-4 tablet:border-0 tablet:bg-transparent tablet:p-0"
     >
-      <p className="mb-3 text-xs font-medium uppercase tracking-[0.12em] text-muted">
+      <p className="mb-3 text-[10px] font-medium uppercase tracking-[0.12em] text-muted">
         Documentation
       </p>
       <ul className="grid max-h-60 gap-0.5 overflow-auto phone:max-h-none phone:grid-cols-2 tablet:grid-cols-1">
@@ -62,7 +62,7 @@ export function DocsNav({ items }: { items: readonly Item[] }) {
               <a
                 href={`#${id}`}
                 aria-current={isActive ? "location" : undefined}
-                className={`block rounded-lg px-2.5 py-[7px] text-sm transition-colors duration-150 ${
+                className={`block rounded-lg px-2.5 py-[7px] text-xs transition-colors duration-150 ${
                   isActive
                     ? "bg-panel-2 text-mint"
                     : "text-muted hover:bg-panel hover:text-fg"

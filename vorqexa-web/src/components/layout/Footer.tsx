@@ -47,10 +47,10 @@ export function Footer() {
           </Link>
         </div>
 
-        <p className="mt-9 text-[0.9375rem] font-medium text-prose">
+        <p className="mt-9 text-[0.8125rem] font-medium text-prose">
           © 2026 Vorqexa. All rights reserved.
         </p>
-        <p className="mt-1.5 text-sm text-muted">{siteConfig.tagline}</p>
+        <p className="mt-1.5 text-xs text-muted">{siteConfig.tagline}</p>
       </Container>
       </div>
     </footer>

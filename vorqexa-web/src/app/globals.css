@@ -32,9 +32,9 @@
   --text-title--letter-spacing: -0.015em;
   --text-card: clamp(1.0625rem, 1rem + 0.2vw, 1.1875rem);
   --text-card--line-height: 1.4;
-  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --text-lead: clamp(0.9375rem, 0.875rem + 0.3vw, 1.125rem);
   --text-lead--line-height: 1.7;
-  --text-copy: clamp(0.9375rem, 0.9rem + 0.15vw, 1.0625rem);
+  --text-copy: clamp(0.8125rem, 0.775rem + 0.15vw, 0.9375rem);
   --text-copy--line-height: 1.7;
 
   /* Page type scale: one calm set of sizes, used everywhere */
@@ -44,12 +44,12 @@
   --text-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
   --text-h2--line-height: 1.15;
   --text-h2--letter-spacing: -0.025em;
-  --text-sub: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-sub: clamp(0.9375rem, 0.875rem + 0.3vw, 1.0625rem);
   --text-sub--line-height: 1.65;
   --text-tile-title: clamp(1.125rem, 1.08rem + 0.25vw, 1.25rem);
   --text-tile-title--line-height: 1.3;
   --text-tile-title--letter-spacing: -0.01em;
-  --text-small: clamp(0.9375rem, 0.92rem + 0.1vw, 1rem);
+  --text-small: clamp(0.8125rem, 0.795rem + 0.1vw, 0.875rem);
   --text-small--line-height: 1.65;
 
   /* Corner radii (circular fallback values; larger squircle values further down) */

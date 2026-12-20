@@ -21,7 +21,7 @@ export function Fees() {
       >
         <Reveal>
           <div>
-            <div className="font-mono text-[13px] text-mint">{fees.eyebrow}</div>
+            <div className="font-mono text-[11px] text-mint">{fees.eyebrow}</div>
             <h2
               className="font-display text-display font-semibold"
               style={{ marginTop: 16 }}
@@ -63,7 +63,7 @@ export function Fees() {
                 />
                 <span className="font-display text-card font-semibold">{fees.card.title}</span>
               </div>
-              <span className="font-mono text-[11px] uppercase tracking-wider text-muted">
+              <span className="font-mono text-[10px] uppercase tracking-wider text-muted">
                 {fees.card.tag}
               </span>
             </div>
@@ -91,7 +91,7 @@ export function Fees() {
                   );
                 })}
 
-                <text x="0" y="226" fill="#ffffff" fillOpacity="0.7" fontSize="11" style={{ fontFamily: MONO }}>
+                <text x="0" y="226" fill="#ffffff" fillOpacity="0.7" fontSize="10" style={{ fontFamily: MONO }}>
                   {fees.card.xLabel}
                 </text>
               </svg>

@@ -9,13 +9,13 @@ function Row({ hidden = false }: { hidden?: boolean }) {
       {chains.list.map((c) => (
         <li
           key={c.slug}
-          className="flex flex-none items-center gap-3.5 whitespace-nowrap text-[1rem] font-medium text-muted"
+          className="flex flex-none items-center gap-3.5 whitespace-nowrap text-[0.875rem] font-medium text-muted"
         >
           <ChainLogo slug={c.slug} short={c.short} size={32} />
           <span>{c.name}</span>
         </li>
       ))}
-      <li className="flex-none whitespace-nowrap text-[1rem] font-medium text-mint">
+      <li className="flex-none whitespace-nowrap text-[0.875rem] font-medium text-mint">
         + {chains.moreCount} more
       </li>
     </ul>
