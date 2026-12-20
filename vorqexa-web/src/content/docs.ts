@@ -27,7 +27,7 @@ export const docsIntro = {
   lead: "Vorqexa is a perpetual trading platform built around a clear, focused trading experience.",
   paragraphs: [
     "These docs explain what Vorqexa is, how the trading flow works, and what to expect when using the platform.",
-    "We aim to keep the product straightforward and the information around it clear, including the role of the technology that supports the trading experience.",
+    "We aim to keep the product straightforward and the information around it clear, ",
   ],
 };
 
@@ -70,11 +70,11 @@ export const docsSections: readonly DocSection[] = [
         type: "steps",
         items: [
           {
-            title: "Connect Your Wallet",
+            title: "Connect Wallet",
             text: "Connect a compatible wallet to the Vorqexa trading application.",
           },
           {
-            title: "Create Your Trading Account",
+            title: "Create Account",
             text: "After your wallet is connected, create your trading account to access the trading features.",
           },
           {
@@ -95,7 +95,7 @@ export const docsSections: readonly DocSection[] = [
           },
           {
             title: "Execution",
-            text: "Once submitted, your order is processed by the trading infrastructure supporting Vorqexa and handled according to the applicable market rules.",
+            text: "Once submitted, your order is matched on the orderbook according to the applicable market rules.",
           },
           {
             title: "Manage Your Position",
@@ -191,11 +191,15 @@ export const docsSections: readonly DocSection[] = [
     blocks: [
       {
         type: "p",
-        text: "Trading costs depend on the market and the current platform configuration. Possible costs include trading fees, funding payments, network fees, and other applicable transaction costs.",
+        text: "Vorqexa keeps trading fees low. Trading fees are 0.2% per round trip, which means opening and closing a position.",
       },
       {
         type: "p",
-        text: "Always review the current fee information shown by Vorqexa before trading. Do not rely on outdated documentation or third-party fee information.",
+        text: "Other costs can still apply depending on the market and the current platform configuration, including funding payments, network fees, and other transaction costs.",
+      },
+      {
+        type: "p",
+        text: "Always review the current fee information shown in the Vorqexa trading app before you trade. Fees can change, and the app is the most current source.",
       },
     ],
   },
@@ -241,35 +245,6 @@ export const docsSections: readonly DocSection[] = [
     ],
   },
   {
-    id: "infrastructure",
-    label: "Infrastructure",
-    title: "Infrastructure",
-    blocks: [
-      { type: "h3", text: "How the Platform Is Supported" },
-      {
-        type: "p",
-        text: "Vorqexa is the product and user-facing trading experience. To support core perpetual trading functionality, Vorqexa uses established third-party trading infrastructure.",
-      },
-      {
-        type: "p",
-        text: "Vorqexa works with a third-party partner on parts of its trading infrastructure through a strategic partnership.",
-      },
-      {
-        type: "p",
-        text: "This allows the Vorqexa team to focus on building the product, interface, user experience, brand, and community while relying on established infrastructure for core trading services.",
-      },
-      { type: "h3", text: "What This Means for Users" },
-      {
-        type: "p",
-        text: "You interact with Vorqexa as the trading platform. The underlying infrastructure operates behind the scenes to support the trading functionality you use.",
-      },
-      {
-        type: "p",
-        text: "We do not present third-party infrastructure as technology independently developed by Vorqexa.",
-      },
-    ],
-  },
-  {
     id: "faq",
     label: "FAQ",
     title: "Frequently Asked Questions",
@@ -291,11 +266,7 @@ export const docsSections: readonly DocSection[] = [
           },
           {
             title: "Does Vorqexa use third-party infrastructure?",
-            text: "Yes. We work with a third-party partner on parts of our trading infrastructure through a strategic partnership. This lets us focus on the product, the interface, and the overall trading experience.",
-          },
-          {
-            title: "Is Vorqexa the same as its infrastructure partner?",
-            text: "No. Vorqexa is the product and user-facing trading platform. Parts of the underlying trading infrastructure are provided by a third party through a strategic partnership.",
+            text: "Yes. Parts of the trading infrastructure are provided by a third party, so the Vorqexa team can focus on the product and the trading experience.",
           },
           {
             title: "Does Vorqexa hold my private keys?",
@@ -397,10 +368,6 @@ export const docsSections: readonly DocSection[] = [
             title: "Community",
             text: "Join the Vorqexa community for updates and discussion.",
             href: siteConfig.socials.telegram,
-          },
-          {
-            title: "Infrastructure",
-            text: "Vorqexa works with a third-party partner on parts of its trading infrastructure through a strategic partnership.",
           },
         ],
       },

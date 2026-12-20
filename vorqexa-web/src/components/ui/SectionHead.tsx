@@ -8,9 +8,11 @@ export function SectionHead({
   intro: string;
 }) {
   return (
-    <Reveal className="mb-head max-w-[560px]">
-      <h2 className="font-display text-title font-semibold">{title}</h2>
-      <p className="mt-3.5 text-lead text-muted">{intro}</p>
+    <Reveal className="mx-auto mb-head max-w-[640px] text-center">
+      <h2 className="font-display text-h2 font-bold">{title}</h2>
+      <p className="text-body-light mx-auto mt-5 max-w-[36ch] text-sub text-prose phone:max-w-[46ch]">
+        {intro}
+      </p>
     </Reveal>
   );
 }

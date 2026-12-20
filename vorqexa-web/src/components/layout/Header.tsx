@@ -7,22 +7,22 @@ import { MobileMenu } from "./MobileMenu";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-base/[0.82] backdrop-blur-[10px]">
+    <header className="relative z-50">
       <Container>
         <nav
           aria-label="Main"
-          className="flex items-center justify-between py-[15px] tablet:py-[18px]"
+          className="flex items-center justify-between py-5 tablet:py-6"
         >
           <Link href="/" aria-label="Vorqexa home">
             <Logo />
           </Link>
 
-          <div className="hidden items-center gap-[22px] tablet:flex desktop:gap-[34px]">
+          <div className="hidden items-center gap-[22px] tablet:flex desktop:gap-[38px]">
             {siteConfig.nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-[14.5px] text-muted transition-colors duration-150 hover:text-fg"
+                className="text-[13px] text-muted transition-colors duration-150 hover:text-fg"
               >
                 {item.label}
               </Link>
@@ -30,7 +30,7 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2.5">
-            <ButtonLink href={siteConfig.dexUrl} size="nav" aria-label="Launch app">
+            <ButtonLink href={siteConfig.dexUrl} variant="primary" size="nav" aria-label="Launch app">
               Launch app
             </ButtonLink>
             <MobileMenu />

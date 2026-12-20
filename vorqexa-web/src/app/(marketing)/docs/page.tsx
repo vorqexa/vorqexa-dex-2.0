@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function DocsPage() {
   return (
     <article className="[overflow-wrap:anywhere]">
-      <p className="text-xs font-medium uppercase tracking-[0.14em] text-mint">
+      <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-mint">
         {docsIntro.eyebrow}
       </p>
       <h1 className="mb-4 mt-3 font-display text-display font-semibold">

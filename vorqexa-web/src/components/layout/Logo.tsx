@@ -8,7 +8,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       width={791}
       height={107}
       priority={!compact}
-      className={compact ? "h-[18px] w-auto" : "h-[19px] w-auto phone:h-[22px]"}
+      className={compact ? "h-[20px] w-auto" : "h-[22px] w-auto phone:h-[26px]"}
     />
   );
 }

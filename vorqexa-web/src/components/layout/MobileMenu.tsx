@@ -59,7 +59,7 @@ export function MobileMenu() {
               key={item.href}
               href={item.href}
               onClick={() => setOpen(false)}
-              className="flex min-h-11 items-center rounded-control px-3 text-fg transition-colors hover:bg-white/5"
+              className="flex min-h-11 items-center rounded-control px-3 text-sm text-fg transition-colors hover:bg-white/5"
             >
               {item.label}
             </Link>

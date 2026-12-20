@@ -1,73 +1,75 @@
 export const hero = {
   title: "Trade Perpetuals. Your Way.",
-  lead: "A focused perpetual trading platform designed to make the trading experience clear, simple, and easy to use.",
+  lead: "Trade perpetual markets on a live orderbook, track every position and PnL in one place, and keep your assets in your own wallet.",
   stats: [
-    { title: "Orderbook Trading", caption: "Real-time market information" },
-    { title: "Perpetual Markets", caption: "Supported perpetual markets" },
-    { title: "Self-Custody", caption: "Control of your assets" },
+    { title: "Live Orderbook", caption: "Real-time bids and asks" },
+    { title: "Perpetual Markets", caption: "Go long or short" },
+    { title: "Self-Custody", caption: "Your wallet, your control" },
   ],
 };
 
 export const features = {
   heading: "Built for Trading",
-  intro: "A straightforward trading environment built around the tools that matter.",
+  intro: "Everything you need to open, manage, and close positions, and nothing you don't.",
   items: [
     {
       title: "Orderbook Trading",
-      text: "Use a familiar orderbook interface to review markets and manage orders with clarity.",
+      text: "Read live bids and asks, place orders, and manage them from one screen.",
     },
     {
       title: "Perpetual Markets",
-      text: "Explore the perpetual markets currently available through Vorqexa.",
+      text: "Go long or short on the perpetual markets listed on Vorqexa.",
     },
     {
       title: "Positions & PnL",
-      text: "Keep track of positions, balances, and PnL from a single trading interface.",
+      text: "See your open positions, balances, and profit and loss at a glance.",
     },
     {
       title: "Self-Custody",
-      text: "Connect a compatible wallet and keep control of your wallet and approvals.",
+      text: "Connect your own wallet and stay in control of your funds and approvals.",
     },
   ],
 };
 
 export const steps = {
-  heading: "Start Trading",
-  intro:
-    "Connect your wallet, complete the setup, fund your trading account, and start trading.",
+  heading: "Start in Four Steps",
+  intro: "Connect, set up, enable trading, and deposit. Then place your first trade.",
   items: [
     {
       title: "Connect Wallet",
-      text: "Connect a compatible wallet to begin the setup process.",
+      text: "Link a compatible wallet to get started.",
     },
     {
-      title: "Create Trading Account",
-      text: "Create your trading account and complete the required setup.",
+      title: "Create Account",
+      text: "Register your wallet to create your trading account.",
     },
     {
       title: "Enable Trading",
-      text: "Enable trading to activate the trading functionality on your account.",
+      text: "Approve trading access so your account can place orders.",
     },
     {
       title: "Deposit Funds",
-      text: "Deposit supported assets into your trading account before placing a trade.",
+      text: "Add supported assets to your account and you are ready to trade.",
     },
   ],
 };
 
-export const infrastructure = {
-  heading: "The Infrastructure Behind Vorqexa",
-  paragraphs: [
-    "Vorqexa is the product you use to discover markets, place trades, and manage positions.",
-    "We work with a third-party partner on parts of our trading infrastructure through a strategic partnership. This lets us focus on the product, the interface, and the overall trading experience.",
-  ],
-  columns: [
-    { title: "Vorqexa", caption: "Product • Interface • Experience • Brand" },
-    { title: "Infrastructure", caption: "Provided through a strategic partnership" },
-  ],
-};
 
 export const cta = {
-  heading: "Start Trading",
-  text: "Connect your compatible wallet and experience Vorqexa.",
+  heading: "Ready to Trade?",
+  text: "Connect your wallet and place your first trade on Vorqexa.",
+};
+
+
+export const fees = {
+  eyebrow: "Low fees",
+  heading: "Near-Zero Trading Costs.",
+  text: "Keep more of what you earn. Vorqexa keeps trading fees low, so costs do not eat into your results.",
+  card: {
+    title: "Keep More",
+    tag: "",
+    xLabel: "Your trades",
+    legendKeep: "What you keep",
+    legendFee: "Fees",
+  },
 };
