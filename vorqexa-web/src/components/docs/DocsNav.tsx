@@ -47,25 +47,22 @@ export function DocsNav({ items }: { items: readonly Item[] }) {
   }, [items]);
 
   return (
-    <nav
-      aria-label="Documentation"
-      className="rounded-panel border border-line bg-panel p-4 tablet:border-0 tablet:bg-transparent tablet:p-0"
-    >
-      <p className="mb-3 text-[10px] font-medium uppercase tracking-[0.12em] text-muted">
+    <nav aria-label="Documentation">
+      <p className="mb-3 hidden text-[10px] font-medium uppercase tracking-[0.12em] text-muted tablet:block">
         Documentation
       </p>
-      <ul className="grid max-h-60 gap-0.5 overflow-auto phone:max-h-none phone:grid-cols-2 tablet:grid-cols-1">
+      <ul className="-mx-gutter flex gap-2 overflow-x-auto px-gutter pb-1 [mask-image:linear-gradient(to_right,#000_88%,transparent)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden tablet:mx-0 tablet:grid tablet:gap-0.5 tablet:overflow-visible tablet:px-0 tablet:pb-0 tablet:[mask-image:none]">
         {items.map(({ id, label }) => {
           const isActive = id === active;
           return (
-            <li key={id}>
+            <li key={id} className="flex-none tablet:flex-auto">
               <a
                 href={`#${id}`}
                 aria-current={isActive ? "location" : undefined}
-                className={`block rounded-lg px-2.5 py-[7px] text-xs transition-colors duration-150 ${
+                className={`flex min-h-10 items-center whitespace-nowrap rounded-full border px-4 text-xs transition-colors duration-150 tablet:block tablet:min-h-0 tablet:rounded-lg tablet:border-0 tablet:px-2.5 tablet:py-[7px] ${
                   isActive
-                    ? "bg-panel-2 text-mint"
-                    : "text-muted hover:bg-panel hover:text-fg"
+                    ? "border-mint/40 bg-panel-2 text-mint"
+                    : "border-line text-muted hover:bg-panel hover:text-fg"
                 }`}
               >
                 {label}

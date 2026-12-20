@@ -48,11 +48,21 @@ const midLabel = mid.toLocaleString("en-US", {
 });
 const spreadLabel = `${spread.toFixed(2)} (${((spread / mid) * 100).toFixed(3)}%)`;
 
-function BookRow({ row, side }: { row: Row; side: "ask" | "bid" }) {
+function BookRow({
+  row,
+  side,
+  mobileHidden = false,
+}: {
+  row: Row;
+  side: "ask" | "bid";
+  mobileHidden?: boolean;
+}) {
   const pct = Math.min(100, (row.total / maxTotal) * 100);
   const isAsk = side === "ask";
   return (
-    <div className="relative flex justify-between px-3.5 py-[5px] font-mono text-[10px] phone:px-[18px] phone:text-[11px]">
+    <div
+      className={`relative ${mobileHidden ? "hidden phone:flex" : "flex"} justify-between px-3.5 py-[5px] font-mono text-[10px] phone:px-[18px] phone:text-[11px]`}
+    >
       <span
         aria-hidden="true"
         className={`bar-grow absolute inset-y-0 z-0 ${isAsk ? "right-0 origin-right bg-ask/8" : "left-0 origin-left bg-mint/8"}`}
@@ -91,8 +101,8 @@ export function OrderBookPreview() {
 
       <div className="pb-1 pt-1.5">
         {/* Farthest ask on top, best ask next to the spread */}
-        {[...askRows].reverse().map((row) => (
-          <BookRow key={row.price} row={row} side="ask" />
+        {[...askRows].reverse().map((row, i) => (
+          <BookRow key={row.price} row={row} side="ask" mobileHidden={i < 2} />
         ))}
       </div>
 
@@ -102,8 +112,8 @@ export function OrderBookPreview() {
       </div>
 
       <div className="pb-1 pt-1.5">
-        {bidRows.map((row) => (
-          <BookRow key={row.price} row={row} side="bid" />
+        {bidRows.map((row, i) => (
+          <BookRow key={row.price} row={row} side="bid" mobileHidden={i >= 4} />
         ))}
       </div>
 
