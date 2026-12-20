@@ -32,7 +32,7 @@ export function ApproachCards({
             {i < items.length - 1 && (
               <span
                 aria-hidden="true"
-                className="divider my-10 max-w-[250px] tablet:hidden"
+                className="divider my-10 block max-w-[250px] tablet:hidden"
               />
             )}
           </li>

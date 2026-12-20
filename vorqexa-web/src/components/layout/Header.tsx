@@ -13,7 +13,7 @@ export function Header() {
           aria-label="Main"
           className="flex items-center justify-between py-5 tablet:py-6"
         >
-          <Link href="/" aria-label="Vorqexa home">
+          <Link href="/" aria-label="Vorqexa home" className="inline-flex min-h-11 items-center">
             <Logo />
           </Link>
 

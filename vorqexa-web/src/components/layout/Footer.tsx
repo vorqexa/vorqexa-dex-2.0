@@ -23,7 +23,7 @@ export function Footer() {
       <SectionDivider />
       <div className="py-section">
       <Container>
-        <Link href="/" aria-label="Vorqexa home" className="inline-block">
+        <Link href="/" aria-label="Vorqexa home" className="inline-flex min-h-11 items-center">
           <Logo compact />
         </Link>
 

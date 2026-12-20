@@ -6,7 +6,7 @@ const navItems = docsSections.map(({ id, label }) => ({ id, label }));
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
   return (
-    <Container className="grid gap-7 pb-16 pt-8 tablet:grid-cols-[245px_minmax(0,1fr)] tablet:gap-[54px] tablet:pb-[90px] tablet:pt-[54px]">
+    <Container className="grid grid-cols-[minmax(0,1fr)] gap-7 pb-16 pt-8 tablet:grid-cols-[245px_minmax(0,1fr)] tablet:gap-[54px] tablet:pb-[90px] tablet:pt-[54px]">
       <aside className="tablet:sticky tablet:top-24 tablet:h-max">
         <DocsNav items={navItems} />
       </aside>
