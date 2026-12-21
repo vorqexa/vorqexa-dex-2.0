@@ -1,16 +1,14 @@
 import { Container } from "@/components/ui/Container";
-import { DocsNav } from "@/components/docs/DocsNav";
-import { docsSections } from "@/content/docs";
-
-const navItems = docsSections.map(({ id, label }) => ({ id, label }));
+import { DocsSidebar } from "@/components/docs/DocsSidebar";
+import { navGroups, searchIndex } from "@/lib/docs-nav";
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
   return (
-    <Container className="grid grid-cols-[minmax(0,1fr)] gap-7 pb-16 pt-8 tablet:grid-cols-[245px_minmax(0,1fr)] tablet:gap-[54px] tablet:pb-[90px] tablet:pt-[54px]">
-      <aside className="tablet:sticky tablet:top-24 tablet:h-max">
-        <DocsNav items={navItems} />
+    <Container className="grid grid-cols-[minmax(0,1fr)] gap-6 pb-16 pt-4 tablet:grid-cols-[230px_minmax(0,1fr)] tablet:gap-12 tablet:pb-24 tablet:pt-8">
+      <aside className="tablet:sticky tablet:top-6 tablet:h-max tablet:max-h-[calc(100dvh-3rem)] tablet:overflow-y-auto tablet:pb-6 tablet:pr-1">
+        <DocsSidebar groups={navGroups} index={searchIndex} />
       </aside>
-      <div className="min-w-0 max-w-[820px]">{children}</div>
+      <div className="min-w-0">{children}</div>
     </Container>
   );
 }
