@@ -2,7 +2,6 @@ import { siteConfig } from "@/config/site";
 import { hero } from "@/content/home";
 import { Container } from "@/components/ui/Container";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { ChevronRight } from "@/components/ui/Icons";
 import { OrderBookPreview } from "./OrderBookPreview";
 
 const d = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
@@ -35,7 +34,7 @@ export function Hero() {
             size="lg"
             aria-label="Launch app"
           >
-            Launch app <ChevronRight />
+            Launch app
           </ButtonLink>
           <ButtonLink
             href="/#how-it-works"

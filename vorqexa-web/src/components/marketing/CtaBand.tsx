@@ -2,7 +2,6 @@ import { siteConfig } from "@/config/site";
 import { cta } from "@/content/home";
 import { Container } from "@/components/ui/Container";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { ChevronRight } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionDivider } from "@/components/ui/Divider";
 
@@ -19,7 +18,7 @@ export function CtaBand() {
           </p>
           <div className="mt-9 flex justify-center">
             <ButtonLink href={siteConfig.dexUrl} variant="glow" size="lg" aria-label="Launch app">
-              Launch app <ChevronRight />
+              Launch app
             </ButtonLink>
           </div>
         </Reveal>
