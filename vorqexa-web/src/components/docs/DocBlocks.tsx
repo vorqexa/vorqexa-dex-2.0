@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { DocBlock } from "@/content/docs";
 import { slugify } from "@/lib/docs-nav";
 
-const body = "mb-4 max-w-[68ch] text-[15px] font-normal leading-7 text-white/75";
+const body = "mb-4 max-w-[68ch] text-[15px] font-normal leading-[1.7] text-white/75";
 
 function Heading({ text }: { text: string }) {
   const id = slugify(text);
@@ -73,7 +73,7 @@ function Block({ block }: { block: DocBlock }) {
 
     case "list":
       return (
-        <ul className="mb-4 max-w-[68ch] list-disc space-y-2 pl-5 text-[15px] font-normal leading-7 text-white/75 marker:text-mint/70">
+        <ul className="mb-4 max-w-[68ch] list-disc space-y-2 pl-5 text-[15px] font-normal leading-[1.7] text-white/75 marker:text-mint/70">
           {block.items.map((item) => (
             <li key={item}>{item}</li>
           ))}
@@ -97,7 +97,7 @@ function Block({ block }: { block: DocBlock }) {
               <h4 className="pt-[3px] text-[15px] font-semibold text-white">
                 {step.title}
               </h4>
-              <p className="mt-1 text-[14.5px] font-normal leading-7 text-white/70">
+              <p className="mt-1 text-[14.5px] font-normal leading-[1.7] text-white/70">
                 {step.text}
               </p>
             </li>
@@ -123,7 +123,7 @@ function Block({ block }: { block: DocBlock }) {
             <circle cx="10" cy="10" r="8" />
             <path d="M10 9v5M10 6.2v.1" />
           </svg>
-          <p className="text-[14.5px] font-normal leading-7 text-white/80">
+          <p className="text-[14.5px] font-normal leading-[1.7] text-white/80">
             <strong className="font-semibold text-white">{block.label}</strong>{" "}
             {block.text}
           </p>

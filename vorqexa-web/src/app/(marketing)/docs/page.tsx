@@ -26,20 +26,20 @@ export default function DocsWelcomePage() {
       <h1 className="mb-4 mt-2 text-[clamp(2rem,1.5rem+2vw,2.875rem)] font-semibold leading-[1.1] tracking-[-0.03em] text-white">
         {docsIntro.title}
       </h1>
-      <p className="mb-4 max-w-[62ch] text-[17px] font-normal leading-8 text-white/80">
+      <p className="mb-4 max-w-[62ch] text-[16px] font-normal leading-[1.65] phone:text-[17px] text-white/80">
         {docsIntro.lead}
       </p>
       {docsIntro.paragraphs.map((text) => (
         <p
           key={text}
-          className="mb-4 max-w-[68ch] text-[15px] font-normal leading-7 text-white/65"
+          className="mb-4 max-w-[68ch] text-[15px] font-normal leading-[1.7] text-white/65"
         >
           {text}
         </p>
       ))}
 
       {docsPageGroups.map((group) => (
-        <section key={group.label} className="mt-12">
+        <section key={group.label} className="mt-10 phone:mt-12">
           <h2 className="mb-4 text-[13px] font-semibold uppercase tracking-[0.1em] text-white/45">
             {group.label}
           </h2>
@@ -48,7 +48,7 @@ export default function DocsWelcomePage() {
               <Link
                 key={page.slug}
                 href={page.href}
-                className="group flex h-full flex-col rounded-card border border-line bg-panel p-5 transition-colors duration-150 hover:border-mint/40 hover:bg-panel-2"
+                className="group flex h-full flex-col rounded-card border border-line bg-panel p-4 transition-colors phone:p-5 duration-150 hover:border-mint/40 hover:bg-panel-2"
               >
                 <span className="flex items-center justify-between gap-3 text-[15.5px] font-semibold text-white">
                   {page.title}

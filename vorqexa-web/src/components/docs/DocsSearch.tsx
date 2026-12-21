@@ -106,12 +106,13 @@ export function DocsSearch({ index }: { index: readonly SearchItem[] }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="flex min-h-10 w-full items-center gap-2.5 rounded-control border border-line bg-panel px-3 text-left text-[13px] text-white/55 transition-colors duration-150 hover:border-white/25 hover:text-white/80"
+        aria-label="Search docs"
+        className="order-2 flex size-11 flex-none items-center justify-center rounded-control border border-line bg-panel text-[13px] text-white/60 transition-colors duration-150 hover:border-white/25 hover:text-white/80 tablet:order-1 tablet:size-auto tablet:min-h-10 tablet:w-full tablet:justify-start tablet:gap-2.5 tablet:px-3 tablet:text-left"
       >
         <svg
           aria-hidden="true"
           viewBox="0 0 20 20"
-          className="size-4 flex-none"
+          className="size-[18px] flex-none tablet:size-4"
           fill="none"
           stroke="currentColor"
           strokeWidth="1.7"
@@ -120,8 +121,8 @@ export function DocsSearch({ index }: { index: readonly SearchItem[] }) {
           <circle cx="9" cy="9" r="5.5" />
           <path d="m13.5 13.5 3 3" />
         </svg>
-        <span className="flex-1">Search docs</span>
-        <kbd className="rounded-md border border-line px-1.5 py-0.5 font-sans text-[11px] text-white/50">
+        <span className="hidden flex-1 tablet:inline">Search docs</span>
+        <kbd className="hidden rounded-md tablet:inline-block border border-line px-1.5 py-0.5 font-sans text-[11px] text-white/50">
           {isMac ? "⌘K" : "Ctrl K"}
         </kbd>
       </button>
